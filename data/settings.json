@@ -1,0 +1,10 @@
+{
+  "labName": "Masters' Union Makers Lab",
+  "institutionName": "Masters' Union School of Business",
+  "deadStockDays": 90,
+  "lowStockMultiplier": 1.5,
+  "defaultLeadTimeDays": 7,
+  "defaultLoanPeriodDays": 7,
+  "currencySymbol": "₹",
+  "currencyLocale": "en-IN"
+}

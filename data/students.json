@@ -1,0 +1,134 @@
+[
+  {
+    "id": "STU-001",
+    "name": "Aarav Sharma",
+    "rollNo": "MU-TBM-2401",
+    "email": "aarav.sharma@mastersunion.org",
+    "program": "PGP TBM",
+    "batch": "Co2025",
+    "phone": "+91 98112 34567",
+    "activeAllotmentsCount": 2,
+    "flaggedIssuesCount": 0
+  },
+  {
+    "id": "STU-002",
+    "name": "Ananya Iyer",
+    "rollNo": "MU-TBM-2414",
+    "email": "ananya.iyer@mastersunion.org",
+    "program": "PGP TBM",
+    "batch": "Co2025",
+    "phone": "+91 98223 45678",
+    "activeAllotmentsCount": 1,
+    "flaggedIssuesCount": 0
+  },
+  {
+    "id": "STU-003",
+    "name": "Rohan Verma",
+    "rollNo": "MU-TBM-2428",
+    "email": "rohan.verma@mastersunion.org",
+    "program": "PGP TBM",
+    "batch": "Co2025",
+    "phone": "+91 98334 56789",
+    "activeAllotmentsCount": 2,
+    "flaggedIssuesCount": 1
+  },
+  {
+    "id": "STU-004",
+    "name": "Sneha Patel",
+    "rollNo": "MU-TBM-2435",
+    "email": "sneha.patel@mastersunion.org",
+    "program": "PGP TBM",
+    "batch": "Co2025",
+    "phone": "+91 98445 67890",
+    "activeAllotmentsCount": 1,
+    "flaggedIssuesCount": 0
+  },
+  {
+    "id": "STU-005",
+    "name": "Vikramaditya Rao",
+    "rollNo": "MU-TBM-2442",
+    "email": "vikram.rao@mastersunion.org",
+    "program": "PGP TBM",
+    "batch": "Co2025",
+    "phone": "+91 98556 78901",
+    "activeAllotmentsCount": 1,
+    "flaggedIssuesCount": 0
+  },
+  {
+    "id": "STU-006",
+    "name": "Meera Nambiar",
+    "rollNo": "MU-TBM-2451",
+    "email": "meera.nambiar@mastersunion.org",
+    "program": "PGP TBM",
+    "batch": "Co2025",
+    "phone": "+91 98667 89012",
+    "activeAllotmentsCount": 1,
+    "flaggedIssuesCount": 0
+  },
+  {
+    "id": "STU-007",
+    "name": "Kabir Malhotra",
+    "rollNo": "MU-RISE-2403",
+    "email": "kabir.m@mastersunion.org",
+    "program": "PGP Rise",
+    "batch": "Co2025",
+    "phone": "+91 98778 90123",
+    "activeAllotmentsCount": 1,
+    "flaggedIssuesCount": 0
+  },
+  {
+    "id": "STU-008",
+    "name": "Pooja Deshmukh",
+    "rollNo": "MU-RISE-2411",
+    "email": "pooja.d@mastersunion.org",
+    "program": "PGP Rise",
+    "batch": "Co2025",
+    "phone": "+91 98889 01234",
+    "activeAllotmentsCount": 0,
+    "flaggedIssuesCount": 0
+  },
+  {
+    "id": "STU-009",
+    "name": "Ishaan Gupta",
+    "rollNo": "MU-UG-2409",
+    "email": "ishaan.gupta@mastersunion.org",
+    "program": "UG Tech & Bus",
+    "batch": "Co2027",
+    "phone": "+91 98990 12345",
+    "activeAllotmentsCount": 0,
+    "flaggedIssuesCount": 0
+  },
+  {
+    "id": "STU-010",
+    "name": "Diya Sengupta",
+    "rollNo": "MU-UG-2418",
+    "email": "diya.s@mastersunion.org",
+    "program": "UG Tech & Bus",
+    "batch": "Co2027",
+    "phone": "+91 98101 23456",
+    "activeAllotmentsCount": 0,
+    "flaggedIssuesCount": 0
+  },
+  {
+    "id": "STU-011",
+    "name": "Arjun Nair",
+    "rollNo": "MU-TBM-2458",
+    "email": "arjun.nair@mastersunion.org",
+    "program": "PGP TBM",
+    "batch": "Co2025",
+    "phone": "+91 98212 34567",
+    "activeAllotmentsCount": 0,
+    "flaggedIssuesCount": 0
+  },
+  {
+    "id": "STU-012",
+    "name": "Tanvi Agarwal",
+    "rollNo": "MU-TBM-2465",
+    "email": "tanvi.a@mastersunion.org",
+    "program": "PGP TBM",
+    "batch": "Co2025",
+    "phone": "+91 98323 45678",
+    "activeAllotmentsCount": 0,
+    "flaggedIssuesCount": 0
+  }
+]

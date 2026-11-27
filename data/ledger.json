@@ -1,0 +1,1430 @@
+[
+  {
+    "id": "TR-0001",
+    "timestamp": "2026-10-23T17:26:26.565Z",
+    "itemCode": "MCU-001",
+    "type": "RECEIVE",
+    "qty": 15,
+    "effect": {
+      "available": 15,
+      "issued": 0,
+      "damaged": 0,
+      "total": 15
+    },
+    "actor": "Lab Lead",
+    "note": "Semester baseline batch procurement"
+  },
+  {
+    "id": "TR-0002",
+    "timestamp": "2026-10-23T17:26:26.565Z",
+    "itemCode": "MCU-002",
+    "type": "RECEIVE",
+    "qty": 25,
+    "effect": {
+      "available": 25,
+      "issued": 0,
+      "damaged": 0,
+      "total": 25
+    },
+    "actor": "Lab Lead",
+    "note": "Bulk stocking"
+  },
+  {
+    "id": "TR-0003",
+    "timestamp": "2026-10-23T17:26:26.565Z",
+    "itemCode": "MCU-003",
+    "type": "RECEIVE",
+    "qty": 30,
+    "effect": {
+      "available": 30,
+      "issued": 0,
+      "damaged": 0,
+      "total": 30
+    },
+    "actor": "Lab Lead",
+    "note": "Bulk stocking"
+  },
+  {
+    "id": "TR-0004",
+    "timestamp": "2026-10-23T17:26:26.565Z",
+    "itemCode": "MCU-004",
+    "type": "RECEIVE",
+    "qty": 18,
+    "effect": {
+      "available": 18,
+      "issued": 0,
+      "damaged": 0,
+      "total": 18
+    },
+    "actor": "Lab Lead",
+    "note": "Bulk stocking"
+  },
+  {
+    "id": "TR-0005",
+    "timestamp": "2026-10-23T17:26:26.565Z",
+    "itemCode": "MCU-005",
+    "type": "RECEIVE",
+    "qty": 6,
+    "effect": {
+      "available": 6,
+      "issued": 0,
+      "damaged": 0,
+      "total": 6
+    },
+    "actor": "Lab Lead",
+    "note": "Asset units A01-A06"
+  },
+  {
+    "id": "TR-0006",
+    "timestamp": "2026-10-23T17:26:26.565Z",
+    "itemCode": "MCU-006",
+    "type": "RECEIVE",
+    "qty": 16,
+    "effect": {
+      "available": 16,
+      "issued": 0,
+      "damaged": 0,
+      "total": 16
+    },
+    "actor": "Lab Lead",
+    "note": "Pico kit stocking"
+  },
+  {
+    "id": "TR-0007",
+    "timestamp": "2026-08-14T17:26:26.565Z",
+    "itemCode": "MCU-007",
+    "type": "RECEIVE",
+    "qty": 12,
+    "effect": {
+      "available": 12,
+      "issued": 0,
+      "damaged": 0,
+      "total": 12
+    },
+    "actor": "Prof. Malhotra",
+    "note": "Initial embedded lab batch"
+  },
+  {
+    "id": "TR-0008",
+    "timestamp": "2026-10-23T17:26:26.565Z",
+    "itemCode": "SEN-001",
+    "type": "RECEIVE",
+    "qty": 25,
+    "effect": {
+      "available": 25,
+      "issued": 0,
+      "damaged": 0,
+      "total": 25
+    },
+    "actor": "Lab Lead",
+    "note": "Ultrasonic stock"
+  },
+  {
+    "id": "TR-0009",
+    "timestamp": "2026-10-23T17:26:26.565Z",
+    "itemCode": "SEN-002",
+    "type": "RECEIVE",
+    "qty": 14,
+    "effect": {
+      "available": 14,
+      "issued": 0,
+      "damaged": 0,
+      "total": 14
+    },
+    "actor": "Lab Lead",
+    "note": "DHT22 stock"
+  },
+  {
+    "id": "TR-0010",
+    "timestamp": "2026-10-23T17:26:26.565Z",
+    "itemCode": "SEN-003",
+    "type": "RECEIVE",
+    "qty": 18,
+    "effect": {
+      "available": 18,
+      "issued": 0,
+      "damaged": 0,
+      "total": 18
+    },
+    "actor": "Lab Lead",
+    "note": "IMU stock"
+  },
+  {
+    "id": "TR-0011",
+    "timestamp": "2026-10-23T17:26:26.565Z",
+    "itemCode": "SEN-004",
+    "type": "RECEIVE",
+    "qty": 30,
+    "effect": {
+      "available": 30,
+      "issued": 0,
+      "damaged": 0,
+      "total": 30
+    },
+    "actor": "Lab Lead",
+    "note": "IR sensors"
+  },
+  {
+    "id": "TR-0012",
+    "timestamp": "2026-10-23T17:26:26.565Z",
+    "itemCode": "SEN-005",
+    "type": "RECEIVE",
+    "qty": 10,
+    "effect": {
+      "available": 10,
+      "issued": 0,
+      "damaged": 0,
+      "total": 10
+    },
+    "actor": "Lab Lead",
+    "note": "Gas sensors"
+  },
+  {
+    "id": "TR-0013",
+    "timestamp": "2026-07-30T17:26:26.565Z",
+    "itemCode": "SEN-006",
+    "type": "RECEIVE",
+    "qty": 8,
+    "effect": {
+      "available": 8,
+      "issued": 0,
+      "damaged": 0,
+      "total": 8
+    },
+    "actor": "Prof. Malhotra",
+    "note": "ToF precision sensors"
+  },
+  {
+    "id": "TR-0014",
+    "timestamp": "2026-10-23T17:26:26.565Z",
+    "itemCode": "SEN-007",
+    "type": "RECEIVE",
+    "qty": 15,
+    "effect": {
+      "available": 15,
+      "issued": 0,
+      "damaged": 0,
+      "total": 15
+    },
+    "actor": "Lab Lead",
+    "note": "PIR sensors"
+  },
+  {
+    "id": "TR-0015",
+    "timestamp": "2026-10-23T17:26:26.565Z",
+    "itemCode": "SEN-008",
+    "type": "RECEIVE",
+    "qty": 12,
+    "effect": {
+      "available": 12,
+      "issued": 0,
+      "damaged": 0,
+      "total": 12
+    },
+    "actor": "Lab Lead",
+    "note": "Soil probes"
+  },
+  {
+    "id": "TR-0016",
+    "timestamp": "2026-10-23T17:26:26.565Z",
+    "itemCode": "MOT-001",
+    "type": "RECEIVE",
+    "qty": 40,
+    "effect": {
+      "available": 40,
+      "issued": 0,
+      "damaged": 0,
+      "total": 40
+    },
+    "actor": "Lab Lead",
+    "note": "SG90 bulk"
+  },
+  {
+    "id": "TR-0017",
+    "timestamp": "2026-10-23T17:26:26.565Z",
+    "itemCode": "MOT-002",
+    "type": "RECEIVE",
+    "qty": 15,
+    "effect": {
+      "available": 15,
+      "issued": 0,
+      "damaged": 0,
+      "total": 15
+    },
+    "actor": "Lab Lead",
+    "note": "MG996R bulk"
+  },
+  {
+    "id": "TR-0018",
+    "timestamp": "2026-10-23T17:26:26.565Z",
+    "itemCode": "MOT-003",
+    "type": "RECEIVE",
+    "qty": 18,
+    "effect": {
+      "available": 18,
+      "issued": 0,
+      "damaged": 0,
+      "total": 18
+    },
+    "actor": "Lab Lead",
+    "note": "N20 geared"
+  },
+  {
+    "id": "TR-0019",
+    "timestamp": "2026-10-28T17:26:26.565Z",
+    "itemCode": "MOT-004",
+    "type": "RECEIVE",
+    "qty": 4,
+    "effect": {
+      "available": 4,
+      "issued": 0,
+      "damaged": 0,
+      "total": 4
+    },
+    "actor": "Lab Lead",
+    "note": "Initial test batch"
+  },
+  {
+    "id": "TR-0020",
+    "timestamp": "2026-11-17T17:26:26.565Z",
+    "itemCode": "MOT-004",
+    "type": "ISSUE",
+    "qty": 4,
+    "effect": {
+      "available": -4,
+      "issued": 4,
+      "damaged": 0,
+      "total": 0
+    },
+    "actor": "Lab Tech",
+    "note": "Full batch issued to Capstone CNC project"
+  },
+  {
+    "id": "TR-0021",
+    "timestamp": "2026-10-23T17:26:26.565Z",
+    "itemCode": "MOT-005",
+    "type": "RECEIVE",
+    "qty": 20,
+    "effect": {
+      "available": 20,
+      "issued": 0,
+      "damaged": 0,
+      "total": 20
+    },
+    "actor": "Lab Lead",
+    "note": "A4988 drivers"
+  },
+  {
+    "id": "TR-0022",
+    "timestamp": "2026-10-23T17:26:26.565Z",
+    "itemCode": "MOT-006",
+    "type": "RECEIVE",
+    "qty": 18,
+    "effect": {
+      "available": 18,
+      "issued": 0,
+      "damaged": 0,
+      "total": 18
+    },
+    "actor": "Lab Lead",
+    "note": "L298N drivers"
+  },
+  {
+    "id": "TR-0023",
+    "timestamp": "2026-10-23T17:26:26.565Z",
+    "itemCode": "BAT-001",
+    "type": "RECEIVE",
+    "qty": 32,
+    "effect": {
+      "available": 32,
+      "issued": 0,
+      "damaged": 0,
+      "total": 32
+    },
+    "actor": "Lab Lead",
+    "note": "18650 cells"
+  },
+  {
+    "id": "TR-0024",
+    "timestamp": "2026-10-28T17:26:26.565Z",
+    "itemCode": "BAT-002",
+    "type": "RECEIVE",
+    "qty": 12,
+    "effect": {
+      "available": 12,
+      "issued": 0,
+      "damaged": 0,
+      "total": 12
+    },
+    "actor": "Lab Lead",
+    "note": "LiPo cells"
+  },
+  {
+    "id": "TR-0025",
+    "timestamp": "2026-11-13T17:26:26.565Z",
+    "itemCode": "BAT-002",
+    "type": "ISSUE",
+    "qty": 8,
+    "effect": {
+      "available": -8,
+      "issued": 8,
+      "damaged": 0,
+      "total": 0
+    },
+    "actor": "Lab Lead",
+    "note": "Issued for Drone club workshop"
+  },
+  {
+    "id": "TR-0026",
+    "timestamp": "2026-10-23T17:26:26.565Z",
+    "itemCode": "BAT-003",
+    "type": "RECEIVE",
+    "qty": 30,
+    "effect": {
+      "available": 30,
+      "issued": 0,
+      "damaged": 0,
+      "total": 30
+    },
+    "actor": "Lab Lead",
+    "note": "TP4056 modules"
+  },
+  {
+    "id": "TR-0027",
+    "timestamp": "2026-10-28T17:26:26.565Z",
+    "itemCode": "PWR-001",
+    "type": "RECEIVE",
+    "qty": 3,
+    "effect": {
+      "available": 3,
+      "issued": 0,
+      "damaged": 0,
+      "total": 3
+    },
+    "actor": "Lab Lead",
+    "note": "Bench supplies"
+  },
+  {
+    "id": "TR-0028",
+    "timestamp": "2026-11-15T17:26:26.565Z",
+    "itemCode": "PWR-001",
+    "type": "ISSUE",
+    "qty": 3,
+    "effect": {
+      "available": -3,
+      "issued": 3,
+      "damaged": 0,
+      "total": 0
+    },
+    "actor": "Lab Tech",
+    "note": "Dedicated to 3D printer bench"
+  },
+  {
+    "id": "TR-0029",
+    "timestamp": "2026-10-23T17:26:26.565Z",
+    "itemCode": "PWR-002",
+    "type": "RECEIVE",
+    "qty": 22,
+    "effect": {
+      "available": 22,
+      "issued": 0,
+      "damaged": 0,
+      "total": 22
+    },
+    "actor": "Lab Lead",
+    "note": "Buck regulators"
+  },
+  {
+    "id": "TR-0030",
+    "timestamp": "2026-10-23T17:26:26.565Z",
+    "itemCode": "PWR-003",
+    "type": "RECEIVE",
+    "qty": 16,
+    "effect": {
+      "available": 16,
+      "issued": 0,
+      "damaged": 0,
+      "total": 16
+    },
+    "actor": "Lab Lead",
+    "note": "Boost regulators"
+  },
+  {
+    "id": "TR-0031",
+    "timestamp": "2026-10-23T17:26:26.565Z",
+    "itemCode": "DSP-001",
+    "type": "RECEIVE",
+    "qty": 20,
+    "effect": {
+      "available": 20,
+      "issued": 0,
+      "damaged": 0,
+      "total": 20
+    },
+    "actor": "Lab Lead",
+    "note": "OLED displays"
+  },
+  {
+    "id": "TR-0032",
+    "timestamp": "2026-10-23T17:26:26.565Z",
+    "itemCode": "DSP-002",
+    "type": "RECEIVE",
+    "qty": 18,
+    "effect": {
+      "available": 18,
+      "issued": 0,
+      "damaged": 0,
+      "total": 18
+    },
+    "actor": "Lab Lead",
+    "note": "LCD 16x2"
+  },
+  {
+    "id": "TR-0033",
+    "timestamp": "2026-10-23T17:26:26.565Z",
+    "itemCode": "MOD-001",
+    "type": "RECEIVE",
+    "qty": 18,
+    "effect": {
+      "available": 18,
+      "issued": 0,
+      "damaged": 0,
+      "total": 18
+    },
+    "actor": "Lab Lead",
+    "note": "Relay boards"
+  },
+  {
+    "id": "TR-0034",
+    "timestamp": "2026-08-09T17:26:26.565Z",
+    "itemCode": "MOD-002",
+    "type": "RECEIVE",
+    "qty": 14,
+    "effect": {
+      "available": 14,
+      "issued": 0,
+      "damaged": 0,
+      "total": 14
+    },
+    "actor": "Prof. Malhotra",
+    "note": "Access control trial"
+  },
+  {
+    "id": "TR-0035",
+    "timestamp": "2026-10-23T17:26:26.565Z",
+    "itemCode": "MOD-003",
+    "type": "RECEIVE",
+    "qty": 14,
+    "effect": {
+      "available": 14,
+      "issued": 0,
+      "damaged": 0,
+      "total": 14
+    },
+    "actor": "Lab Lead",
+    "note": "Bluetooth modules"
+  },
+  {
+    "id": "TR-0036",
+    "timestamp": "2026-10-23T17:26:26.565Z",
+    "itemCode": "TLS-001",
+    "type": "RECEIVE",
+    "qty": 4,
+    "effect": {
+      "available": 4,
+      "issued": 0,
+      "damaged": 0,
+      "total": 4
+    },
+    "actor": "Lab Lead",
+    "note": "Fluke multimeters"
+  },
+  {
+    "id": "TR-0037",
+    "timestamp": "2026-10-23T17:26:26.565Z",
+    "itemCode": "TLS-002",
+    "type": "RECEIVE",
+    "qty": 3,
+    "effect": {
+      "available": 3,
+      "issued": 0,
+      "damaged": 0,
+      "total": 3
+    },
+    "actor": "Lab Lead",
+    "note": "Soldering stations"
+  },
+  {
+    "id": "TR-0038",
+    "timestamp": "2026-10-23T17:26:26.565Z",
+    "itemCode": "TLS-003",
+    "type": "RECEIVE",
+    "qty": 2,
+    "effect": {
+      "available": 2,
+      "issued": 0,
+      "damaged": 0,
+      "total": 2
+    },
+    "actor": "Lab Lead",
+    "note": "Rigol oscilloscopes"
+  },
+  {
+    "id": "TR-0039",
+    "timestamp": "2026-10-23T17:26:26.565Z",
+    "itemCode": "TLS-004",
+    "type": "RECEIVE",
+    "qty": 10,
+    "effect": {
+      "available": 10,
+      "issued": 0,
+      "damaged": 0,
+      "total": 10
+    },
+    "actor": "Lab Lead",
+    "note": "Wire strippers"
+  },
+  {
+    "id": "TR-0040",
+    "timestamp": "2026-10-28T17:26:26.565Z",
+    "itemCode": "WIR-001",
+    "type": "RECEIVE",
+    "qty": 20,
+    "effect": {
+      "available": 20,
+      "issued": 0,
+      "damaged": 0,
+      "total": 20
+    },
+    "actor": "Lab Lead",
+    "note": "Jumper M-M stocking"
+  },
+  {
+    "id": "TR-0041",
+    "timestamp": "2026-10-23T17:26:26.565Z",
+    "itemCode": "WIR-002",
+    "type": "RECEIVE",
+    "qty": 35,
+    "effect": {
+      "available": 35,
+      "issued": 0,
+      "damaged": 0,
+      "total": 35
+    },
+    "actor": "Lab Lead",
+    "note": "Jumper M-F stocking"
+  },
+  {
+    "id": "TR-0042",
+    "timestamp": "2026-10-23T17:26:26.565Z",
+    "itemCode": "WIR-003",
+    "type": "RECEIVE",
+    "qty": 28,
+    "effect": {
+      "available": 28,
+      "issued": 0,
+      "damaged": 0,
+      "total": 28
+    },
+    "actor": "Lab Lead",
+    "note": "Jumper F-F stocking"
+  },
+  {
+    "id": "TR-0043",
+    "timestamp": "2026-10-23T17:26:26.565Z",
+    "itemCode": "WIR-004",
+    "type": "RECEIVE",
+    "qty": 10,
+    "effect": {
+      "available": 10,
+      "issued": 0,
+      "damaged": 0,
+      "total": 10
+    },
+    "actor": "Lab Lead",
+    "note": "Hookup wire spools"
+  },
+  {
+    "id": "TR-0044",
+    "timestamp": "2026-10-23T17:26:26.565Z",
+    "itemCode": "WIR-005",
+    "type": "RECEIVE",
+    "qty": 10,
+    "effect": {
+      "available": 10,
+      "issued": 0,
+      "damaged": 0,
+      "total": 10
+    },
+    "actor": "Lab Lead",
+    "note": "Heat shrink boxes"
+  },
+  {
+    "id": "TR-0045",
+    "timestamp": "2026-10-23T17:26:26.565Z",
+    "itemCode": "PAS-001",
+    "type": "RECEIVE",
+    "qty": 20,
+    "effect": {
+      "available": 20,
+      "issued": 0,
+      "damaged": 0,
+      "total": 20
+    },
+    "actor": "Lab Lead",
+    "note": "220 ohm resistors"
+  },
+  {
+    "id": "TR-0046",
+    "timestamp": "2026-10-23T17:26:26.565Z",
+    "itemCode": "PAS-002",
+    "type": "RECEIVE",
+    "qty": 20,
+    "effect": {
+      "available": 20,
+      "issued": 0,
+      "damaged": 0,
+      "total": 20
+    },
+    "actor": "Lab Lead",
+    "note": "10k ohm resistors"
+  },
+  {
+    "id": "TR-0047",
+    "timestamp": "2026-10-28T17:26:26.565Z",
+    "itemCode": "PAS-003",
+    "type": "RECEIVE",
+    "qty": 10,
+    "effect": {
+      "available": 10,
+      "issued": 0,
+      "damaged": 0,
+      "total": 10
+    },
+    "actor": "Lab Lead",
+    "note": "LED packs"
+  },
+  {
+    "id": "TR-0048",
+    "timestamp": "2026-10-23T17:26:26.565Z",
+    "itemCode": "PAS-004",
+    "type": "RECEIVE",
+    "qty": 8,
+    "effect": {
+      "available": 8,
+      "issued": 0,
+      "damaged": 0,
+      "total": 8
+    },
+    "actor": "Lab Lead",
+    "note": "Capacitor kits"
+  },
+  {
+    "id": "TR-0049",
+    "timestamp": "2026-10-28T17:26:26.565Z",
+    "itemCode": "FST-001",
+    "type": "RECEIVE",
+    "qty": 10,
+    "effect": {
+      "available": 10,
+      "issued": 0,
+      "damaged": 0,
+      "total": 10
+    },
+    "actor": "Lab Lead",
+    "note": "M3 kits"
+  },
+  {
+    "id": "TR-0050",
+    "timestamp": "2026-10-23T17:26:26.565Z",
+    "itemCode": "FST-002",
+    "type": "RECEIVE",
+    "qty": 12,
+    "effect": {
+      "available": 12,
+      "issued": 0,
+      "damaged": 0,
+      "total": 12
+    },
+    "actor": "Lab Lead",
+    "note": "M4 kits"
+  },
+  {
+    "id": "TR-0051",
+    "timestamp": "2026-10-23T17:26:26.565Z",
+    "itemCode": "FST-003",
+    "type": "RECEIVE",
+    "qty": 10,
+    "effect": {
+      "available": 10,
+      "issued": 0,
+      "damaged": 0,
+      "total": 10
+    },
+    "actor": "Lab Lead",
+    "note": "Brass standoffs"
+  },
+  {
+    "id": "TR-0052",
+    "timestamp": "2026-10-23T17:26:26.565Z",
+    "itemCode": "FST-004",
+    "type": "RECEIVE",
+    "qty": 25,
+    "effect": {
+      "available": 25,
+      "issued": 0,
+      "damaged": 0,
+      "total": 25
+    },
+    "actor": "Lab Lead",
+    "note": "Cable ties"
+  },
+  {
+    "id": "TR-0053",
+    "timestamp": "2026-10-28T17:26:26.565Z",
+    "itemCode": "SLD-001",
+    "type": "RECEIVE",
+    "qty": 8,
+    "effect": {
+      "available": 8,
+      "issued": 0,
+      "damaged": 0,
+      "total": 8
+    },
+    "actor": "Lab Lead",
+    "note": "Solder spools"
+  },
+  {
+    "id": "TR-0054",
+    "timestamp": "2026-10-23T17:26:26.565Z",
+    "itemCode": "SLD-002",
+    "type": "RECEIVE",
+    "qty": 12,
+    "effect": {
+      "available": 12,
+      "issued": 0,
+      "damaged": 0,
+      "total": 12
+    },
+    "actor": "Lab Lead",
+    "note": "Flux tubs"
+  },
+  {
+    "id": "TR-0055",
+    "timestamp": "2026-10-23T17:26:26.565Z",
+    "itemCode": "SLD-003",
+    "type": "RECEIVE",
+    "qty": 15,
+    "effect": {
+      "available": 15,
+      "issued": 0,
+      "damaged": 0,
+      "total": 15
+    },
+    "actor": "Lab Lead",
+    "note": "Desolder wick"
+  },
+  {
+    "id": "TR-0056",
+    "timestamp": "2026-10-28T17:26:26.565Z",
+    "itemCode": "FIL-001",
+    "type": "RECEIVE",
+    "qty": 8,
+    "effect": {
+      "available": 8,
+      "issued": 0,
+      "damaged": 0,
+      "total": 8
+    },
+    "actor": "Lab Lead",
+    "note": "Black PLA spools"
+  },
+  {
+    "id": "TR-0057",
+    "timestamp": "2026-10-23T17:26:26.565Z",
+    "itemCode": "FIL-002",
+    "type": "RECEIVE",
+    "qty": 10,
+    "effect": {
+      "available": 10,
+      "issued": 0,
+      "damaged": 0,
+      "total": 10
+    },
+    "actor": "Lab Lead",
+    "note": "White PLA spools"
+  },
+  {
+    "id": "TR-0058",
+    "timestamp": "2026-07-20T17:26:26.565Z",
+    "itemCode": "FIL-003",
+    "type": "RECEIVE",
+    "qty": 7,
+    "effect": {
+      "available": 7,
+      "issued": 0,
+      "damaged": 0,
+      "total": 7
+    },
+    "actor": "Prof. Malhotra",
+    "note": "PETG spools special project"
+  },
+  {
+    "id": "TR-0059",
+    "timestamp": "2026-10-23T17:26:26.565Z",
+    "itemCode": "ADH-001",
+    "type": "RECEIVE",
+    "qty": 18,
+    "effect": {
+      "available": 18,
+      "issued": 0,
+      "damaged": 0,
+      "total": 18
+    },
+    "actor": "Lab Lead",
+    "note": "Hot glue sticks"
+  },
+  {
+    "id": "TR-0060",
+    "timestamp": "2026-10-23T17:26:26.565Z",
+    "itemCode": "ADH-002",
+    "type": "RECEIVE",
+    "qty": 10,
+    "effect": {
+      "available": 10,
+      "issued": 0,
+      "damaged": 0,
+      "total": 10
+    },
+    "actor": "Lab Lead",
+    "note": "Kapton tape"
+  },
+  {
+    "id": "TR-0061",
+    "timestamp": "2026-10-23T17:26:26.565Z",
+    "itemCode": "SAF-001",
+    "type": "RECEIVE",
+    "qty": 12,
+    "effect": {
+      "available": 12,
+      "issued": 0,
+      "damaged": 0,
+      "total": 12
+    },
+    "actor": "Lab Lead",
+    "note": "Nitrile gloves"
+  },
+  {
+    "id": "TR-0062",
+    "timestamp": "2026-10-23T17:26:26.565Z",
+    "itemCode": "SAF-002",
+    "type": "RECEIVE",
+    "qty": 8,
+    "effect": {
+      "available": 8,
+      "issued": 0,
+      "damaged": 0,
+      "total": 8
+    },
+    "actor": "Lab Lead",
+    "note": "IPA bottles"
+  },
+  {
+    "id": "TR-0063",
+    "timestamp": "2026-11-02T17:26:26.565Z",
+    "itemCode": "WIR-001",
+    "type": "CONSUME",
+    "qty": 3,
+    "effect": {
+      "available": -3,
+      "issued": 0,
+      "damaged": 0,
+      "total": -3
+    },
+    "actor": "Aarav Sharma",
+    "note": "Venture Studio Hackathon"
+  },
+  {
+    "id": "TR-0064",
+    "timestamp": "2026-11-09T17:26:26.565Z",
+    "itemCode": "WIR-001",
+    "type": "CONSUME",
+    "qty": 4,
+    "effect": {
+      "available": -4,
+      "issued": 0,
+      "damaged": 0,
+      "total": -4
+    },
+    "actor": "Rohan Verma",
+    "note": "Sensor array wiring"
+  },
+  {
+    "id": "TR-0065",
+    "timestamp": "2026-11-23T17:26:26.565Z",
+    "itemCode": "WIR-001",
+    "type": "CONSUME",
+    "qty": 4,
+    "effect": {
+      "available": -4,
+      "issued": 0,
+      "damaged": 0,
+      "total": -4
+    },
+    "actor": "Sneha Patel",
+    "note": "Robotics lab build"
+  },
+  {
+    "id": "TR-0066",
+    "timestamp": "2026-11-05T17:26:26.565Z",
+    "itemCode": "PAS-003",
+    "type": "CONSUME",
+    "qty": 2,
+    "effect": {
+      "available": -2,
+      "issued": 0,
+      "damaged": 0,
+      "total": -2
+    },
+    "actor": "Ananya Iyer",
+    "note": "Status panel mockups"
+  },
+  {
+    "id": "TR-0067",
+    "timestamp": "2026-11-19T17:26:26.565Z",
+    "itemCode": "PAS-003",
+    "type": "CONSUME",
+    "qty": 3,
+    "effect": {
+      "available": -3,
+      "issued": 0,
+      "damaged": 0,
+      "total": -3
+    },
+    "actor": "Meera Nambiar",
+    "note": "Wearable feedback LEDs"
+  },
+  {
+    "id": "TR-0068",
+    "timestamp": "2026-11-07T17:26:26.565Z",
+    "itemCode": "FST-001",
+    "type": "CONSUME",
+    "qty": 2,
+    "effect": {
+      "available": -2,
+      "issued": 0,
+      "damaged": 0,
+      "total": -2
+    },
+    "actor": "Vikramaditya Rao",
+    "note": "Laser cutter chassis assembly"
+  },
+  {
+    "id": "TR-0069",
+    "timestamp": "2026-11-22T17:26:26.565Z",
+    "itemCode": "FST-001",
+    "type": "CONSUME",
+    "qty": 3,
+    "effect": {
+      "available": -3,
+      "issued": 0,
+      "damaged": 0,
+      "total": -3
+    },
+    "actor": "Kabir Malhotra",
+    "note": "Drone frame bolts"
+  },
+  {
+    "id": "TR-0070",
+    "timestamp": "2026-11-03T17:26:26.565Z",
+    "itemCode": "SLD-001",
+    "type": "CONSUME",
+    "qty": 2,
+    "effect": {
+      "available": -2,
+      "issued": 0,
+      "damaged": 0,
+      "total": -2
+    },
+    "actor": "Lab Associate",
+    "note": "Weekend soldering workshop"
+  },
+  {
+    "id": "TR-0071",
+    "timestamp": "2026-11-16T17:26:26.565Z",
+    "itemCode": "SLD-001",
+    "type": "CONSUME",
+    "qty": 2,
+    "effect": {
+      "available": -2,
+      "issued": 0,
+      "damaged": 0,
+      "total": -2
+    },
+    "actor": "Rohan Verma",
+    "note": "PCB assembly"
+  },
+  {
+    "id": "TR-0072",
+    "timestamp": "2026-10-31T17:26:26.565Z",
+    "itemCode": "FIL-001",
+    "type": "CONSUME",
+    "qty": 2,
+    "effect": {
+      "available": -2,
+      "issued": 0,
+      "damaged": 0,
+      "total": -2
+    },
+    "actor": "Lab Lead",
+    "note": "3D print lab queue"
+  },
+  {
+    "id": "TR-0073",
+    "timestamp": "2026-11-13T17:26:26.565Z",
+    "itemCode": "FIL-001",
+    "type": "CONSUME",
+    "qty": 3,
+    "effect": {
+      "available": -3,
+      "issued": 0,
+      "damaged": 0,
+      "total": -3
+    },
+    "actor": "Aarav Sharma",
+    "note": "Drone arms and prop guards"
+  },
+  {
+    "id": "TR-0074",
+    "timestamp": "2026-11-08T17:26:26.565Z",
+    "itemCode": "PAS-001",
+    "type": "CONSUME",
+    "qty": 4,
+    "effect": {
+      "available": -4,
+      "issued": 0,
+      "damaged": 0,
+      "total": -4
+    },
+    "actor": "Lab Tech",
+    "note": "Class packs"
+  },
+  {
+    "id": "TR-0075",
+    "timestamp": "2026-11-11T17:26:26.565Z",
+    "itemCode": "PAS-002",
+    "type": "CONSUME",
+    "qty": 3,
+    "effect": {
+      "available": -3,
+      "issued": 0,
+      "damaged": 0,
+      "total": -3
+    },
+    "actor": "Lab Tech",
+    "note": "Pull-up packs"
+  },
+  {
+    "id": "TR-0076",
+    "timestamp": "2026-11-20T17:26:26.565Z",
+    "itemCode": "ADH-001",
+    "type": "CONSUME",
+    "qty": 4,
+    "effect": {
+      "available": -4,
+      "issued": 0,
+      "damaged": 0,
+      "total": -4
+    },
+    "actor": "Lab Tech",
+    "note": "Bench replenishment"
+  },
+  {
+    "id": "TR-0077",
+    "timestamp": "2026-11-15T17:26:26.565Z",
+    "itemCode": "MCU-003",
+    "type": "ISSUE",
+    "qty": 3,
+    "effect": {
+      "available": -3,
+      "issued": 3,
+      "damaged": 0,
+      "total": 0
+    },
+    "refId": "ALT-0001",
+    "actor": "Prof. Malhotra",
+    "note": "Issued to Aarav Sharma"
+  },
+  {
+    "id": "TR-0078",
+    "timestamp": "2026-11-15T17:26:26.565Z",
+    "itemCode": "SEN-003",
+    "type": "ISSUE",
+    "qty": 2,
+    "effect": {
+      "available": -2,
+      "issued": 2,
+      "damaged": 0,
+      "total": 0
+    },
+    "refId": "ALT-0002",
+    "actor": "Prof. Malhotra",
+    "note": "Issued to Aarav Sharma"
+  },
+  {
+    "id": "TR-0079",
+    "timestamp": "2026-11-22T17:26:26.565Z",
+    "itemCode": "SEN-001",
+    "type": "ISSUE",
+    "qty": 4,
+    "effect": {
+      "available": -4,
+      "issued": 4,
+      "damaged": 0,
+      "total": 0
+    },
+    "refId": "ALT-0003",
+    "actor": "Student Lab Associate",
+    "note": "Issued to Ananya Iyer"
+  },
+  {
+    "id": "TR-0080",
+    "timestamp": "2026-11-25T17:26:26.565Z",
+    "itemCode": "SEN-001",
+    "type": "RETURN",
+    "qty": 2,
+    "effect": {
+      "available": 2,
+      "issued": -2,
+      "damaged": 0,
+      "total": 0
+    },
+    "refId": "ALT-0003",
+    "actor": "Student Lab Associate",
+    "note": "Partial return in Good condition"
+  },
+  {
+    "id": "TR-0081",
+    "timestamp": "2026-11-12T17:26:26.565Z",
+    "itemCode": "MCU-005",
+    "type": "ISSUE",
+    "qty": 1,
+    "effect": {
+      "available": -1,
+      "issued": 1,
+      "damaged": 0,
+      "total": 0
+    },
+    "refId": "ALT-0004",
+    "actor": "Lab Lead",
+    "note": "Issued to Rohan Verma"
+  },
+  {
+    "id": "TR-0082",
+    "timestamp": "2026-11-21T17:26:26.565Z",
+    "itemCode": "DSP-001",
+    "type": "ISSUE",
+    "qty": 2,
+    "effect": {
+      "available": -2,
+      "issued": 2,
+      "damaged": 0,
+      "total": 0
+    },
+    "refId": "ALT-0005",
+    "actor": "Student Lab Associate",
+    "note": "Issued to Rohan Verma"
+  },
+  {
+    "id": "TR-0083",
+    "timestamp": "2026-11-23T17:26:26.565Z",
+    "itemCode": "MOT-001",
+    "type": "ISSUE",
+    "qty": 3,
+    "effect": {
+      "available": -3,
+      "issued": 3,
+      "damaged": 0,
+      "total": 0
+    },
+    "refId": "ALT-0006",
+    "actor": "Lab Technician",
+    "note": "Issued to Sneha Patel"
+  },
+  {
+    "id": "TR-0084",
+    "timestamp": "2026-11-19T17:26:26.565Z",
+    "itemCode": "MOT-005",
+    "type": "ISSUE",
+    "qty": 4,
+    "effect": {
+      "available": -4,
+      "issued": 4,
+      "damaged": 0,
+      "total": 0
+    },
+    "refId": "ALT-0007",
+    "actor": "Student Lab Associate",
+    "note": "Issued to Vikramaditya Rao"
+  },
+  {
+    "id": "TR-0085",
+    "timestamp": "2026-11-24T17:26:26.565Z",
+    "itemCode": "MOT-005",
+    "type": "RETURN",
+    "qty": 1,
+    "effect": {
+      "available": 1,
+      "issued": -1,
+      "damaged": 0,
+      "total": 0
+    },
+    "refId": "ALT-0007",
+    "actor": "Student Lab Associate",
+    "note": "Partial return in Good condition"
+  },
+  {
+    "id": "TR-0086",
+    "timestamp": "2026-11-24T17:26:26.565Z",
+    "itemCode": "MCU-006",
+    "type": "ISSUE",
+    "qty": 2,
+    "effect": {
+      "available": -2,
+      "issued": 2,
+      "damaged": 0,
+      "total": 0
+    },
+    "refId": "ALT-0008",
+    "actor": "Lab Lead",
+    "note": "Issued to Meera Nambiar"
+  },
+  {
+    "id": "TR-0087",
+    "timestamp": "2026-11-25T17:26:26.565Z",
+    "itemCode": "TLS-001",
+    "type": "ISSUE",
+    "qty": 1,
+    "effect": {
+      "available": -1,
+      "issued": 1,
+      "damaged": 0,
+      "total": 0
+    },
+    "refId": "ALT-0009",
+    "actor": "Lab Lead",
+    "note": "Issued to Kabir Malhotra (Unit A01)"
+  },
+  {
+    "id": "TR-0088",
+    "timestamp": "2026-11-07T17:26:26.565Z",
+    "itemCode": "SEN-002",
+    "type": "ISSUE",
+    "qty": 2,
+    "effect": {
+      "available": -2,
+      "issued": 2,
+      "damaged": 0,
+      "total": 0
+    },
+    "refId": "ALT-0010",
+    "actor": "Lab Technician",
+    "note": "Issued to Pooja Deshmukh"
+  },
+  {
+    "id": "TR-0089",
+    "timestamp": "2026-11-13T17:26:26.565Z",
+    "itemCode": "SEN-002",
+    "type": "RETURN",
+    "qty": 2,
+    "effect": {
+      "available": 2,
+      "issued": -2,
+      "damaged": 0,
+      "total": 0
+    },
+    "refId": "ALT-0010",
+    "actor": "Lab Technician",
+    "note": "Full return in Good condition"
+  },
+  {
+    "id": "TR-0090",
+    "timestamp": "2026-11-02T17:26:26.565Z",
+    "itemCode": "MOT-001",
+    "type": "ISSUE",
+    "qty": 2,
+    "effect": {
+      "available": -2,
+      "issued": 2,
+      "damaged": 0,
+      "total": 0
+    },
+    "refId": "ALT-0011",
+    "actor": "Student Lab Associate",
+    "note": "Issued to Ishaan Gupta"
+  },
+  {
+    "id": "TR-0091",
+    "timestamp": "2026-11-08T17:26:26.565Z",
+    "itemCode": "MOT-001",
+    "type": "RETURN",
+    "qty": 2,
+    "effect": {
+      "available": 2,
+      "issued": -2,
+      "damaged": 0,
+      "total": 0
+    },
+    "refId": "ALT-0011",
+    "actor": "Student Lab Associate",
+    "note": "Full return in Good condition"
+  },
+  {
+    "id": "TR-0092",
+    "timestamp": "2026-11-21T17:26:26.565Z",
+    "itemCode": "TLS-001",
+    "type": "DAMAGE",
+    "qty": 1,
+    "effect": {
+      "available": -1,
+      "issued": 0,
+      "damaged": 1,
+      "total": 0
+    },
+    "refId": "FLT-0001",
+    "actor": "Lab Lead",
+    "note": "Blown fuse during bench test (Unit A02)"
+  },
+  {
+    "id": "TR-0093",
+    "timestamp": "2026-11-15T17:26:26.565Z",
+    "itemCode": "MCU-005",
+    "type": "DAMAGE",
+    "qty": 1,
+    "effect": {
+      "available": -1,
+      "issued": 0,
+      "damaged": 1,
+      "total": 0
+    },
+    "refId": "FLT-0002",
+    "actor": "Lab Lead",
+    "note": "Micro-HDMI port 0 pins shorted (Unit A01)"
+  },
+  {
+    "id": "TR-0094",
+    "timestamp": "2026-11-09T17:26:26.565Z",
+    "itemCode": "MOT-002",
+    "type": "DAMAGE",
+    "qty": 1,
+    "effect": {
+      "available": -1,
+      "issued": 0,
+      "damaged": 1,
+      "total": 0
+    },
+    "refId": "FLT-0003",
+    "actor": "Lab Technician",
+    "note": "Internal intermediate gears stripped"
+  }
+]

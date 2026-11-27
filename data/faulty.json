@@ -1,0 +1,37 @@
+[
+  {
+    "id": "FLT-0001",
+    "itemCode": "TLS-001",
+    "itemName": "Fluke 101 Pocket Digital Multimeter",
+    "assetTag": "TLS-001-A02",
+    "qty": 1,
+    "reason": "Blown internal 10A current measurement fuse during motor surge testing",
+    "reportedBy": "Aarav Sharma (STU-001)",
+    "date": "2026-11-21T17:26:26.565Z",
+    "status": "Awaiting repair",
+    "repairNotes": "Replacement fast-blow 10A 600V ceramic fuse on order."
+  },
+  {
+    "id": "FLT-0002",
+    "itemCode": "MCU-005",
+    "itemName": "Raspberry Pi 4 Model B (4GB RAM)",
+    "assetTag": "MCU-005-A01",
+    "qty": 1,
+    "reason": "Micro-HDMI port 0 pins bent and shorted",
+    "reportedBy": "Rohan Verma (STU-003)",
+    "date": "2026-11-15T17:26:26.565Z",
+    "status": "Under maintenance",
+    "repairNotes": "Port 1 still functional; testing headless VNC server config."
+  },
+  {
+    "id": "FLT-0003",
+    "itemCode": "MOT-002",
+    "itemName": "MG996R Metal Gear High Torque Servo",
+    "qty": 1,
+    "reason": "Continuous jittering and stripped brass intermediate gear",
+    "reportedBy": "Vikramaditya Rao (STU-005)",
+    "date": "2026-11-09T17:26:26.565Z",
+    "status": "Beyond repair",
+    "repairNotes": "Motor driver IC burned out. Marked for component salvage."
+  }
+]

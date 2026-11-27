@@ -1,0 +1,50 @@
+[
+  {
+    "id": "PO-0001",
+    "poNumber": "PO-2026-089",
+    "createdAt": "2026-11-22T17:26:26.565Z",
+    "expectedDelivery": "2026-11-29T17:26:26.565Z",
+    "supplier": "Robu.in",
+    "status": "OPEN",
+    "items": [
+      {
+        "itemCode": "MOT-004",
+        "itemName": "NEMA 17 Stepper Motor 1.5A 42BYGH48",
+        "qty": 10,
+        "unitCost": 850
+      },
+      {
+        "itemCode": "BAT-002",
+        "itemName": "LiPo Battery Pack 3.7V 1200mAh 25C with JST",
+        "qty": 15,
+        "unitCost": 450
+      }
+    ],
+    "totalCost": 15250,
+    "notes": "Urgent replenishment for Capstone Robotics cohort."
+  },
+  {
+    "id": "PO-0002",
+    "poNumber": "PO-2026-081",
+    "createdAt": "2026-10-30T17:26:26.565Z",
+    "expectedDelivery": "2026-11-06T17:26:26.565Z",
+    "supplier": "Amazon Business",
+    "status": "RECEIVED",
+    "items": [
+      {
+        "itemCode": "TLS-001",
+        "itemName": "Fluke 101 Pocket Digital Multimeter",
+        "qty": 4,
+        "unitCost": 3450
+      },
+      {
+        "itemCode": "FST-001",
+        "itemName": "M3 Stainless Steel 304 Bolt & Nut Set 300 pcs",
+        "qty": 10,
+        "unitCost": 480
+      }
+    ],
+    "totalCost": 18600,
+    "notes": "Semester batch equipment upgrade."
+  }
+]
